@@ -1,0 +1,43 @@
+# Relatório Técnico: Análise Visual e Evidências por Dados 📊
+
+Este relatório analisa as visualizações geradas no projeto de Ciência de Dados sobre o consumo de energia no Amazonas, conectando as imagens aos dados numéricos extraídos.
+
+---
+
+## 1. Evolução do Consumo (Anual) - `evolucao_consumo.png`
+**Análise:** O gráfico de linha mostra uma trajetória ascendente consistente desde 2011.
+- **Pergunta:** Qual foi o crescimento total do consumo observado no período histórico?
+- **Resposta:** O consumo saltou de um patamar inicial em 2011 para acumular um total histórico de **87.709.958,42 MWh**. O gráfico mostra que, apesar de flutuações econômicas, a eletrificação e o crescimento populacional no Amazonas mantiveram a curva em ascensão.
+
+---
+
+## 2. Consumo por Setor Econômico - `consumo_setores.png`
+**Análise:** O gráfico de barras destaca a predominância de três setores principais.
+- **Pergunta:** Quais setores são os pilares da demanda energética amazonense?
+- **Resposta:** O setor **Residencial** lidera com **33,18%** (29,1 milhões de MWh), seguido pelo **Industrial** com **28,53%** (25,0 milhões de MWh) e **Comercial** com **21,22%** (18,6 milhões de MWh). Juntos, esses três setores representam mais de 80% de toda a energia consumida no estado.
+
+---
+
+## 3. Sazonalidade: SIN vs Sistemas Isolados - `sazonalidade_sistemas.png`
+**Análise:** O gráfico compara o Sistema Interligado (SIN) com o interior (Isolados) nos últimos 5 anos.
+- **Pergunta:** Como a geografia do estado influencia a estabilidade do consumo?
+- **Resposta:** O **SIN** (Norte Interligado) responde por **68,57%** do consumo, concentrado em Manaus, e apresenta picos sazonais agressivos no final de cada ano (Verão Amazônico). Já os **Sistemas Isolados** representam **31,43%** e possuem uma curva mais distribuída, porém com custos de geração muito mais elevados por dependerem de térmicas locais.
+
+---
+
+## 4. Comparação PCA vs MDS - `pca_mds_comparison.png`
+**Análise:** Dois mapas de dispersão que buscam agrupar os dados por similaridade.
+- **Pergunta:** A redução de 6 variáveis para 2 dimensões foi confiável?
+- **Resposta:** Sim. O **PCA** conseguiu explicar **95,09%** da variância total dos dados. A imagem mostra dois clusters (grupos) perfeitamente separados por cores, provando que o perfil de consumo do interior (Sistemas Isolados) é estatisticamente diferente do perfil da capital, não apenas em volume, mas na "assinatura" de como a energia é usada.
+
+---
+
+## 5. Receitas e Impostos (SAMP 2025) - `samp_receitas.png`
+**Análise:** Foca nos componentes financeiros da fatura de energia em 2025.
+- **Pergunta:** Qual o impacto tributário na conta de energia do consumidor amazonense em 2025?
+- **Resposta:** A arrecadação é massiva. Somente em 2025, o **ICMS** somou **R$ 33.998.512,12** e o **COFINS R$ 23.403.973,74**. Além disso, a **Energia Consumida (kWh)** totalizou **402.597.515,00 kWh**, enquanto a **Energia Compensada (Solar/GD)** já atinge a marca impressionante de **190.231.673,00 kWh**, indicando que quase 1/3 da necessidade energética está sendo mitigada por geração própria dos usuários.
+
+---
+
+## Conclusão Visual
+Os dados provam que o Amazonas vive um momento de transição: uma base histórica dependente de grandes indústrias e sistemas isolados caros, mas com um movimento acelerado em direção à **Geração Distribuída (Solar)** em 2025, que já compensa quase metade do consumo faturado em certas categorias.

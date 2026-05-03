@@ -1,0 +1,7 @@
+# Ignorar arquivos de dados grandes (acima do limite do GitHub)
+samp-2025.csv
+data/Dados brutos.csv
+
+# Ignorar pastas virtuais do Python
+__pycache__/
+*.pyc

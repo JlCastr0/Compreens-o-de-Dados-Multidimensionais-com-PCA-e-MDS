@@ -1,0 +1,84 @@
+﻿# RelatÃ³rio TÃ©cnico: AnÃ¡lise Visual e EvidÃªncias por Dados ðŸ“Š
+
+Este relatÃ³rio analisa as visualizaÃ§Ãµes geradas no projeto de CiÃªncia de Dados sobre o consumo de energia no Amazonas, conectando as imagens aos dados numÃ©ricos extraÃ­dos.
+
+---
+
+## 1. EvoluÃ§Ã£o do Consumo (Anual) - `evolucao_consumo.png`
+**AnÃ¡lise:** O grÃ¡fico de linha mostra uma trajetÃ³ria ascendente consistente desde 2011.
+- **Pergunta:** Qual foi o crescimento total do consumo observado no perÃ­odo histÃ³rico?
+- **Resposta:** O consumo saltou de um patamar inicial em 2011 para acumular um total histÃ³rico de **87.709.958,42 MWh**. O grÃ¡fico mostra que, apesar de flutuaÃ§Ãµes econÃ´micas, a eletrificaÃ§Ã£o e o crescimento populacional no Amazonas mantiveram a curva em ascensÃ£o.
+
+---
+
+## 2. Consumo por Setor EconÃ´mico - `consumo_setores.png`
+**AnÃ¡lise:** O grÃ¡fico de barras destaca a predominÃ¢ncia de trÃªs setores principais.
+- **Pergunta:** Quais setores sÃ£o os pilares da demanda energÃ©tica amazonense?
+- **Resposta:** O setor **Residencial** lidera com **33,18%** (29,1 milhÃµes de MWh), seguido pelo **Industrial** com **28,53%** (25,0 milhÃµes de MWh) e **Comercial** com **21,22%** (18,6 milhÃµes de MWh). Juntos, esses trÃªs setores representam mais de 80% de toda a energia consumida no estado.
+
+---
+
+## 3. Sazonalidade: SIN vs Sistemas Isolados - `sazonalidade_sistemas.png`
+**AnÃ¡lise:** O grÃ¡fico compara o Sistema Interligado (SIN) com o interior (Isolados) nos Ãºltimos 5 anos.
+- **Pergunta:** Como a geografia do estado influencia a estabilidade do consumo?
+- **Resposta:** O **SIN** (Norte Interligado) responde por **68,57%** do consumo, concentrado em Manaus, e apresenta picos sazonais agressivos no final de cada ano (VerÃ£o AmazÃ´nico). JÃ¡ os **Sistemas Isolados** representam **31,43%** e possuem uma curva mais distribuÃ­da, porÃ©m com custos de geraÃ§Ã£o muito mais elevados por dependerem de tÃ©rmicas locais.
+
+---
+
+## 4. ComparaÃ§Ã£o PCA vs MDS - `pca_mds_comparison.png`
+**AnÃ¡lise:** Dois mapas de dispersÃ£o que buscam agrupar os dados por similaridade.
+- **Pergunta:** A reduÃ§Ã£o de 6 variÃ¡veis para 2 dimensÃµes foi confiÃ¡vel?
+- **Resposta:** Sim. O **PCA** conseguiu explicar **95,09%** da variÃ¢ncia total dos dados. A imagem mostra dois clusters (grupos) perfeitamente separados por cores, provando que o perfil de consumo do interior (Sistemas Isolados) Ã© estatisticamente diferente do perfil da capital, nÃ£o apenas em volume, mas na "assinatura" de como a energia Ã© usada.
+
+---
+
+## 5. Receitas e Impostos (SAMP 2025) - `samp_receitas.png`
+**AnÃ¡lise:** Foca nos componentes financeiros da fatura de energia em 2025.
+- **Pergunta:** Qual o impacto tributÃ¡rio na conta de energia do consumidor amazonense em 2025?
+- **Resposta:** A arrecadaÃ§Ã£o Ã© massiva. Somente em 2025, o **ICMS** somou **R$ 33.998.512,12** e o **COFINS R$ 23.403.973,74**. AlÃ©m disso, a **Energia Consumida (kWh)** totalizou **402.597.515,00 kWh**, enquanto a **Energia Compensada (Solar/GD)** jÃ¡ atinge a marca impressionante de **190.231.673,00 kWh**, indicando que quase 1/3 da necessidade energÃ©tica estÃ¡ sendo mitigada por geraÃ§Ã£o prÃ³pria dos usuÃ¡rios.
+
+---
+
+## ConclusÃ£o Visual
+Os dados provam que o Amazonas vive um momento de transiÃ§Ã£o: uma base histÃ³rica dependente de grandes indÃºstrias e sistemas isolados caros, mas com um movimento acelerado em direÃ§Ã£o Ã  **GeraÃ§Ã£o DistribuÃ­da (Solar)** em 2025, que jÃ¡ compensa quase metade do consumo faturado em certas categorias.
+# RecomendaÃ§Ãµes EstratÃ©gicas Baseadas em Dados (Amazonas) ðŸš€
+
+Com base na anÃ¡lise de mais de uma dÃ©cada de dados e no detalhamento de 2025, podemos propor as seguintes aÃ§Ãµes prÃ¡ticas para gestores, engenheiros e formuladores de polÃ­ticas:
+
+---
+
+## 1. DescentralizaÃ§Ã£o EnergÃ©tica no Interior (Sistemas Isolados)
+**O Dado:** 31,43% do consumo vem de sistemas isolados, que sÃ£o caros e poluentes.
+**A AÃ§Ã£o:** Acelerar a substituiÃ§Ã£o de tÃ©rmicas a diesel por **Mini-grids Solares com Baterias**. 
+**Justificativa:** A anÃ¡lise do SAMP 2025 mostrou que a GeraÃ§Ã£o DistribuÃ­da (GD) jÃ¡ compensa 190 GWh. O interior tem um potencial subutilizado que reduziria drasticamente o custo da Conta de Desenvolvimento EnergÃ©tico (CDE) que todos os brasileiros pagam.
+
+---
+
+## 2. GestÃ£o de Demanda no "VerÃ£o AmazÃ´nico"
+**O Dado:** O setor Residencial (33,18%) causa picos agressivos de consumo nos meses de calor intenso (sazonalidade comprovada nos grÃ¡ficos).
+**A AÃ§Ã£o:** Implementar programas de **EficiÃªncia EnergÃ©tica focados em ClimatizaÃ§Ã£o**.
+**Justificativa:** Incentivar a troca de aparelhos de ar-condicionado antigos por tecnologia Inverter atravÃ©s de bÃ´nus na fatura ou parcerias com o comÃ©rcio. Isso reduziria a carga de pico no SIN, evitando sobrecargas no sistema de Manaus.
+
+---
+
+## 3. RevisÃ£o da Estrutura TributÃ¡ria para Baixa Renda
+**O Dado:** ArrecadaÃ§Ã£o de R$ 33,9M de ICMS e R$ 23,4M de COFINS em 2025.
+**A AÃ§Ã£o:** Propor a **IsenÃ§Ã£o Progressiva de ICMS** para consumidores de Tarifa Social que adotarem medidas de economia.
+**Justificativa:** O peso dos impostos Ã© alto. Usar a economia gerada pela eficiÃªncia para reduzir a base de cÃ¡lculo do imposto criaria um cÃ­rculo virtuoso de adimplÃªncia e economia de energia.
+
+---
+
+## 4. Planejamento de Rede Diferenciado (Insights PCA/MDS)
+**O Dado:** O PCA/MDS provou (95% de variÃ¢ncia) que o perfil do interior Ã© estatisticamente diferente da capital (mais focado em Rural e expansÃ£o de clientes).
+**A AÃ§Ã£o:** **Fim da polÃ­tica "One-Size-Fits-All"**. 
+**Justificativa:** O planejamento de expansÃ£o para Manaus deve focar em **Smart Grids** e suporte Ã  IndÃºstria (PC1 do PCA). O planejamento para o interior deve focar em **Sistemas de Terceira GeraÃ§Ã£o (Off-grid)** e eletrificaÃ§Ã£o rural sustentÃ¡vel (PC2 do PCA).
+
+---
+
+## 5. IntegraÃ§Ã£o Inteligente da GeraÃ§Ã£o DistribuÃ­da (GD)
+**O Dado:** Quase 1/3 da energia em certas categorias jÃ¡ Ã© compensada por solar em 2025.
+**A AÃ§Ã£o:** A distribuidora deve atuar como um **Orquestrador de Recursos EnergÃ©ticos DistribuÃ­dos (DER)**.
+**Justificativa:** Em vez de ver a GD como perda de receita, a Amazonas Energia pode utilizar esses 190 GWh injetados para aliviar subestaÃ§Ãµes sobrecarregadas durante o dia, postergando investimentos caros em infraestrutura de cobre.
+
+---
+**ConclusÃ£o:** Os dados saÃ­ram do papel e mostram que o caminho para o Amazonas Ã© a **SolarizaÃ§Ã£o do Interior** e a **EficiÃªncia TÃ©rmica na Capital**.

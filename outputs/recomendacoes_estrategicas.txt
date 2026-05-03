@@ -1,0 +1,41 @@
+# Recomendações Estratégicas Baseadas em Dados (Amazonas) 🚀
+
+Com base na análise de mais de uma década de dados e no detalhamento de 2025, podemos propor as seguintes ações práticas para gestores, engenheiros e formuladores de políticas:
+
+---
+
+## 1. Descentralização Energética no Interior (Sistemas Isolados)
+**O Dado:** 31,43% do consumo vem de sistemas isolados, que são caros e poluentes.
+**A Ação:** Acelerar a substituição de térmicas a diesel por **Mini-grids Solares com Baterias**. 
+**Justificativa:** A análise do SAMP 2025 mostrou que a Geração Distribuída (GD) já compensa 190 GWh. O interior tem um potencial subutilizado que reduziria drasticamente o custo da Conta de Desenvolvimento Energético (CDE) que todos os brasileiros pagam.
+
+---
+
+## 2. Gestão de Demanda no "Verão Amazônico"
+**O Dado:** O setor Residencial (33,18%) causa picos agressivos de consumo nos meses de calor intenso (sazonalidade comprovada nos gráficos).
+**A Ação:** Implementar programas de **Eficiência Energética focados em Climatização**.
+**Justificativa:** Incentivar a troca de aparelhos de ar-condicionado antigos por tecnologia Inverter através de bônus na fatura ou parcerias com o comércio. Isso reduziria a carga de pico no SIN, evitando sobrecargas no sistema de Manaus.
+
+---
+
+## 3. Revisão da Estrutura Tributária para Baixa Renda
+**O Dado:** Arrecadação de R$ 33,9M de ICMS e R$ 23,4M de COFINS em 2025.
+**A Ação:** Propor a **Isenção Progressiva de ICMS** para consumidores de Tarifa Social que adotarem medidas de economia.
+**Justificativa:** O peso dos impostos é alto. Usar a economia gerada pela eficiência para reduzir a base de cálculo do imposto criaria um círculo virtuoso de adimplência e economia de energia.
+
+---
+
+## 4. Planejamento de Rede Diferenciado (Insights PCA/MDS)
+**O Dado:** O PCA/MDS provou (95% de variância) que o perfil do interior é estatisticamente diferente da capital (mais focado em Rural e expansão de clientes).
+**A Ação:** **Fim da política "One-Size-Fits-All"**. 
+**Justificativa:** O planejamento de expansão para Manaus deve focar em **Smart Grids** e suporte à Indústria (PC1 do PCA). O planejamento para o interior deve focar em **Sistemas de Terceira Geração (Off-grid)** e eletrificação rural sustentável (PC2 do PCA).
+
+---
+
+## 5. Integração Inteligente da Geração Distribuída (GD)
+**O Dado:** Quase 1/3 da energia em certas categorias já é compensada por solar em 2025.
+**A Ação:** A distribuidora deve atuar como um **Orquestrador de Recursos Energéticos Distribuídos (DER)**.
+**Justificativa:** Em vez de ver a GD como perda de receita, a Amazonas Energia pode utilizar esses 190 GWh injetados para aliviar subestações sobrecarregadas durante o dia, postergando investimentos caros em infraestrutura de cobre.
+
+---
+**Conclusão:** Os dados saíram do papel e mostram que o caminho para o Amazonas é a **Solarização do Interior** e a **Eficiência Térmica na Capital**.

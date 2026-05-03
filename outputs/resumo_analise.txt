@@ -1,0 +1,26 @@
+=== RESUMO GERAL DA ANÁLISE (AMAZONAS) ===
+Consumo Total Histórico: 87,709,958.42 MWh
+Total de Unidades Consumidoras: 155,561,753
+Período: 01/2011 a 12/2024
+
+
+--- Consumo por Setor Econômico (N1) ---
+Residencial: 29,102,370.07 MWh (33.18%)
+Industrial: 25,019,842.60 MWh (28.53%)
+Comercial: 18,613,371.28 MWh (21.22%)
+Poder Público: 7,680,126.69 MWh (8.76%)
+Serviço Público: 3,080,256.32 MWh (3.51%)
+Iluminação Pública: 2,255,282.03 MWh (2.57%)
+Rural: 1,066,469.51 MWh (1.22%)
+Consumo Próprio: 892,239.93 MWh (1.02%)
+
+
+--- Modelo de Contratação ---
+Cativo: 72,965,019.72 MWh (83.19%)
+Livre: 14,744,938.70 MWh (16.81%)
+
+
+--- Sistemas Isolados vs SIN ---
+Norte Interligado: 60,146,600.34 MWh (68.57%)
+Sistemas Isolados: 27,563,358.09 MWh (31.43%)
+

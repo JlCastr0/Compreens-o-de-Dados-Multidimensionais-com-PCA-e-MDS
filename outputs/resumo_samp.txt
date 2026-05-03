@@ -1,0 +1,19 @@
+=== ANÁLISE DETALHADA SAMP 2025 - AMAZONAS ENERGIA ===
+Período: 01/2025 a 12/2025
+
+
+--- Métricas Acumuladas no Período ---
+Energia Consumida Total: 402,597,515.00 kWh
+Média Mensal de Consumidores: 1,049,318
+
+
+--- Arrecadação de Impostos ---
+ICMS (R$): R$ 33,998,512.12
+PIS/PASEP (R$): R$ 4,726,733.62
+COFINS (R$): R$ 23,403,973.74
+PIS/COFINS (R$): R$ 96,839.00
+
+
+--- Impacto da Geração Distribuída (GD) ---
+Energia Compensada (GD): 190,231,673.00 kWh
+

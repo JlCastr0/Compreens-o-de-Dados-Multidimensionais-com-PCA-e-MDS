@@ -1,0 +1,16 @@
+=== RESULTADOS PCA ===
+Variância PC1: 83.26%
+Variância PC2: 11.83%
+Total Explicado: 95.09%
+
+Contribuição das Variáveis (Loadings):
+                         PC1       PC2
+Residencial         0.434425  0.025836
+Industrial          0.442348  0.012437
+Comercial           0.442433 -0.019700
+Poder Público       0.414154  0.177599
+Rural              -0.298092  0.875044
+Total_Consumidores  0.399342  0.448939
+
+=== RESULTADOS MDS ===
+Stress final: 2488.72
